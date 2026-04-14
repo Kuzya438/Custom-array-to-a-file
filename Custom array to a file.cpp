@@ -1,6 +1,5 @@
 #include <iostream>
 #include <cstdlib>
-#include <string>
 #include <fstream>
 
 void initializationArray(int* array, int size);
@@ -9,7 +8,7 @@ int main() {
 	setlocale(LC_ALL, "RU");
 
 	int size{};
-	std::cout << "Ââåäèòå ðàçìåð ìàññèâà: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ€Ð°Ð·Ð¼ÐµÑ€ Ð¼Ð°ÑÑÐ¸Ð²Ð°: ";
 	std::cin >> size;
 	int* array{ new int[size] };
 
